@@ -262,7 +262,8 @@ WHERE {
   OPTIONAL { ?person ns1:hasSurname   ?surname. }
   OPTIONAL { ?person ns1:hasSIMONidentifier ?simeonId. }
 }
-ORDER BY ?surname ?givenName ?startDate```
+ORDER BY ?surname ?givenName ?startDate
+```
 
 Copilot: Great question! Let me analyze the differences between the working query and the one I generated. Here are the key differences:
 
