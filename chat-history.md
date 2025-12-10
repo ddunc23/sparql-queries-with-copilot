@@ -966,7 +966,7 @@ LIMIT 50
 
 This will make your sample extraction much faster and still provide rich, useful data for query development!
 
-### **This did indeed work.**
+### *This did indeed work.*
 
 **User: I've updated the sample data. Can you write me a query that returns all the theodolites and their makers please?**
 
