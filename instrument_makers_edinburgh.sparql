@@ -1,0 +1,29 @@
+PREFIX simeon: <http://www.toolsofknowledge.org/SIMEOn#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX crm: <http://www.cidoc-crm.org/cidoc-crm/>
+
+# Query to find people with addresses in Edinburgh
+
+SELECT DISTINCT ?person ?personName ?address ?addressName
+WHERE {
+  # Find persons (not just any actor, specifically people)
+  ?person a simeon:Person .
+  
+  # Find AtAddress events that involve the person
+  ?atAddressEvent a simeon:AtAddress .
+  ?atAddressEvent simeon:involvedOccupant ?person .
+  
+  # Link to the actual Address/Place
+  ?atAddressEvent simeon:occupied ?address .
+  ?address a simeon:Address .
+  
+  # Filter for Edinburgh (case-insensitive search in address location)
+  ?address simeon:locatedIn ?place .
+  ?place simeon:hasLocation ?location .
+  FILTER(CONTAINS(LCASE(?location), "edinburgh"))
+  
+  # Optional: Get names
+  OPTIONAL { ?person rdfs:label ?personName }
+  OPTIONAL { ?address rdfs:label ?addressName }
+}
+ORDER BY ?personName

@@ -1,0 +1,718 @@
+@prefix ns1: <http://www.toolsofknowledge.org/SIMEOn#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdf4j: <http://rdf4j.org/schema/rdf4j#> .
+@prefix sesame: <http://www.openrdf.org/schema/sesame#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix fn: <http://www.w3.org/2005/xpath-functions#> .
+
+ns1:0005b554-d327-3c84-8f8d-af9059afd6cd a ns1:Person;
+  ns1:hasGivenName "Widow";
+  ns1:hasSurname "AULT" .
+
+ns1:9d883421-094e-3dfe-9e84-3271bfce9ef8 a ns1:Object;
+  ns1:hasName "\"measuring tape, by John Rabone and Sons, English, mid-/late 19th Century to early 20th Century\"";
+  ns1:hasDescription """\"66 foot tape in leather case, with manual winder.  One side of tape measures in links.
+
+Condition: fair; complete.\"""" .
+
+ns1:027f3fb2-fc37-3023-952a-654c072786ef a ns1:Organisation;
+  ns1:hasName "James", "NEWCOMBE", "NEWCOMB" .
+
+ns1:02e0db65-9752-3561-b26e-650da4ab0673 a ns1:Organisation;
+  ns1:hasName "James", "LONG" .
+
+ns1:0449d6f8-ffcd-3f2c-a2d6-6fd5f966f42f a ns1:Organisation;
+  ns1:hasName "Henry", "MARRIOTT" .
+
+ns1:05bf4a28-202f-3fee-a108-aeadfa1b763e a ns1:Organisation;
+  ns1:hasName "WAGNER GEBRUEDER" .
+
+ns1:066bd158-db2d-34d9-9c6c-ab9536452697 a ns1:Organisation;
+  ns1:hasName "John (I)", "BLACKBURN" .
+
+ns1:0766e52a-7d5c-3974-9d56-627109044aa3 a ns1:Organisation;
+  ns1:hasName "George", "ATKINS" .
+
+ns1:0805ce17-ceb6-3890-a42f-2ed85fa5a9ad a ns1:Organisation;
+  ns1:hasName "M'LACHLAN", "Hugh", "MCLACHLAN" .
+
+ns1:09d89c07-c7f1-370a-ad48-8810ed00d23c a ns1:Organisation;
+  ns1:hasName "Thomas (I)", "ARMSTRONG" .
+
+ns1:0b171991-997c-3912-a552-47d33642878a a ns1:Organisation;
+  ns1:hasName "William (I)", "FRAZER, FRAZIER, FRASIER", "FRASER" .
+
+ns1:0b49d364-cb2e-3126-8c3b-466005098f82 a ns1:Organisation;
+  ns1:hasName "GUIBERT Jule, Julius J, GURBLET", "Jules", "GUIBLET" .
+
+ns1:0c9b546d-14d6-3f9c-be7d-50cac8c9aaf4 a ns1:Organisation;
+  ns1:hasName "HARRIS", "John (III)", "Possibly the same as HARRIS John (I)*" .
+
+ns1:0cfe33a9-2ef4-3a7f-b156-2657aba09fb0 a ns1:Organisation;
+  ns1:hasName "Frederick Christian, Friedrich", "Fredrick (sic)", "ACCUM" .
+
+ns1:0de4dc6b-4cda-3566-9410-cde078d20b6c a ns1:Organisation;
+  ns1:hasName "Daniel", "QUAR, QUARR, QUAIRE, Daniell", "QUARE" .
+
+ns1:0e3ac187-1f36-3975-ae50-30e13bf90308 a ns1:Organisation;
+  ns1:hasName "BURTON", "George (I)" .
+
+ns1:0e59fa8b-f099-38e7-be4c-f59b07e2b6c4 a ns1:Organisation;
+  ns1:hasName "George", "DIXEY" .
+
+ns1:0e75bdb2-6c4f-3739-807e-84020d23f797 a ns1:Organisation;
+  ns1:hasName "PARIS SPECTACLES MAKERS' SOCIETY", "SOCIÉTÉ DES LUNETIERS" .
+
+ns1:0ee875ef-52bc-315b-8c08-d682f72c3e2f a ns1:Organisation;
+  ns1:hasName "Alexander", "AFFLECK", "AFLECK" .
+
+ns1:0f6f4691-3bb6-3171-adf8-06e6de466053 a ns1:Organisation;
+  ns1:hasName "William (I)", "PONTIFIX", "PONTIFEX" .
+
+ns1:1062f972-3363-36ee-beba-c44f013f333e a ns1:Organisation;
+  ns1:hasName "John George", "WEST" .
+
+ns1:10762396-8b5a-339d-aca3-fa5deb3436bc a ns1:Organisation;
+  ns1:hasName "James", "AITCHISON" .
+
+ns1:10a09c48-f544-3592-912c-65830e282520 a ns1:Organisation;
+  ns1:hasName "WRIGHT", "Thomas (I)" .
+
+ns1:10a6e215-517f-3cd1-8cd2-35ec33ed2307 a ns1:Organisation;
+  ns1:hasName "James William", "BENSON" .
+
+ns1:120665b9-a24b-333b-8ae8-ecbe44562d90 a ns1:Organisation;
+  ns1:hasName "VARLEY", "Cornelius John" .
+
+ns1:12423367-293c-3af5-b8a5-91e3816864a4 a ns1:Organisation;
+  ns1:hasName "Thomas", "NICHOLLS" .
+
+ns1:12bfffb5-3f73-347d-9489-67f20cc06684 a ns1:Organisation;
+  ns1:hasName "Thomas (I)", "BLUNT" .
+
+ns1:12dcc7ac-725e-3c3b-b400-9be596fadfc3 a ns1:Organisation;
+  ns1:hasName "James", "CHAMPNESS", "CHAMPNEYS" .
+
+ns1:134e24ca-8f20-3119-ac8c-d12e92e12701 a ns1:Organisation;
+  ns1:hasName "ADAMS", "Thomas (II)" .
+
+ns1:13efcfa6-7e7c-31d7-9b0c-736c3688dbb1 a ns1:Organisation;
+  ns1:hasName "Samuel", "GODBEHERE", "GOODBEHERE" .
+
+ns1:154d11d4-3ed6-3691-b733-fe254b2cef83 a ns1:Organisation;
+  ns1:hasName "William Lewis", "NICHOLL" .
+
+ns1:159a5326-7cc9-3812-bf0c-e8733457a643 a ns1:Organisation;
+  ns1:hasName "Richard", "RUST" .
+
+ns1:16b80780-7b72-3aba-b4ff-a2a80a8f422a a ns1:Organisation;
+  ns1:hasName "William (II)", "FRODSHAM" .
+
+ns1:172cc9b2-ee76-34ac-9e5c-c7b16a440b22 a ns1:Organisation;
+  ns1:hasName "James", "RIPLEY" .
+
+ns1:18d4a789-35e0-3594-851e-cb8372678a46 a ns1:Organisation;
+  ns1:hasName "Peter", "LEALAND", "LELEND" .
+
+ns1:19b1141c-0f18-35cd-9f8d-6e5b5b48e39d a ns1:Organisation;
+  ns1:hasName "Henry (II)", "GREGORY" .
+
+ns1:1a2b53f2-87a3-3243-ac97-9110fe954de7 a ns1:Organisation;
+  ns1:hasName "James (only)", "James Andrew", "ANDERSON" .
+
+ns1:1b262d46-c373-3002-b802-2aadf082d93a a ns1:Organisation;
+  ns1:hasName "William", "TITFORD" .
+
+ns1:1bb0f63e-cd1b-3121-953e-b73a7b8586d6 a ns1:Organisation;
+  ns1:hasName "James (II)", "WATT" .
+
+ns1:1c99d9d9-6465-364e-8973-cf7db4053c48 a ns1:Organisation;
+  ns1:hasName "William (IV)", "JOHNSON" .
+
+ns1:1d22d0e3-855a-3604-806f-8db28355a730 a ns1:Organisation;
+  ns1:hasName "AMADIO", "Francisco, Francesco", "Francis (II)" .
+
+ns1:1e1109e8-0e77-30ab-a6f8-2970b69d1651 a ns1:Organisation;
+  ns1:hasName "SMITH", "Egerton (II)" .
+
+ns1:1fb33325-dc01-37c2-8b83-126c11ed8978 a ns1:Organisation;
+  ns1:hasName "William", "HEATON" .
+
+ns1:2085d59c-ee51-3978-91bd-d76280b2bd61 a ns1:Organisation;
+  ns1:hasName "DRIVER", "John Samuel" .
+
+ns1:22fac468-65b0-337f-bd57-1b9dc42c4211 a ns1:Organisation;
+  ns1:hasName "Thomas", "BEESLEY" .
+
+ns1:23f6d865-d108-337a-8af8-aa8df1216a1c a ns1:Organisation;
+  ns1:hasName "James M.", "NAPIER" .
+
+ns1:2448f9e8-780d-3072-9b42-08af5c52f20b a ns1:Organisation;
+  ns1:hasName "Messrs DAVIS", "DAVIS BROS." .
+
+ns1:2632d0f4-d022-35cd-a70d-0ad89e0c1650 a ns1:Organisation;
+  ns1:hasName "Joseph", "BALDEN" .
+
+ns1:2aa2ce6a-6126-34fe-8ec3-1f1413ad5a0d a ns1:Organisation;
+  ns1:hasName "David", "BOUTS" .
+
+ns1:2d292958-90f7-335f-9be5-8b71bc9e4cb9 a ns1:Organisation;
+  ns1:hasName "ABRAHAM", "Abraham" .
+
+ns1:2e666717-95a3-3adf-bd87-56b00addbda2 a ns1:Organisation;
+  ns1:hasName "BROWN", "George B." .
+
+ns1:2e7c13b7-572b-3ebe-a5a3-bf06e8eeaf8b a ns1:Organisation;
+  ns1:hasName "Joseph", "MOXON" .
+
+ns1:2e802218-3117-3ab2-9c0e-41ad3940d50a a ns1:Organisation;
+  ns1:hasName "GRUBB", "Howard" .
+
+ns1:30883876-6b48-3305-b31a-1d8ba06cdef5 a ns1:Organisation;
+  ns1:hasName "George", "BROTHERTON" .
+
+ns1:3132abad-e985-36a1-b1ad-ccff46a367f2 a ns1:Organisation;
+  ns1:hasName "John Benjamin", "DANCER" .
+
+ns1:3205dabd-ab36-385d-b7fe-df13db560c1b a ns1:Organisation;
+  ns1:hasName "THEILER", "Meinrad Wendel" .
+
+ns1:32941aab-df99-3dea-9418-fe6f49c41510 a ns1:Organisation;
+  ns1:hasName "James (I)", "MURRAY" .
+
+ns1:32cafc3c-c161-3129-b0ef-425e46d312de a ns1:Organisation;
+  ns1:hasName "James (III)", "SIMMS" .
+
+ns1:3ac58307-67b0-3e37-8f2f-8895da95d96d a ns1:Organisation;
+  ns1:hasName "PROUT BROS." .
+
+ns1:3ae5dcd0-eba3-3053-9c47-70bd6869b567 a ns1:Organisation;
+  ns1:hasName "George", "HEARNE" .
+
+ns1:3afb2960-cc9f-3f57-914f-456503abc520 a ns1:Organisation;
+  ns1:hasName "Robert", "MURRAY" .
+
+ns1:3afc5761-0956-36e5-b3fc-726a26c75137 a ns1:Organisation;
+  ns1:hasName "Robert (II)", "STODDART" .
+
+ns1:3b034fcb-d862-3ff3-9939-a8a378e9cfcd a ns1:Organisation;
+  ns1:hasName "John Clowes", "GRUNDY" .
+
+ns1:3d450b44-e9c9-37ce-8ac5-4bf7340ec05e a ns1:Organisation;
+  ns1:hasName "William", "BOLTON" .
+
+ns1:3e4a258d-2c0a-35e5-8c55-247891195be9 a ns1:Organisation;
+  ns1:hasName "DIXEY", "Charles Wastell" .
+
+ns1:3f205093-cf80-31b5-9771-fd40848dc8e8 a ns1:Organisation;
+  ns1:hasName "SMITH", "William Oliver" .
+
+ns1:3f720ecf-4938-3d2c-9dfa-4586caf660b4 a ns1:Organisation;
+  ns1:hasName "James Templer", "SHENSTON" .
+
+ns1:3fe462ee-60bc-3218-ae59-4cb903528b6d a ns1:Organisation;
+  ns1:hasName "John (I)", "Iohn", "COGGS" .
+
+ns1:42574bad-3119-3772-add5-b621226462ea a ns1:Organisation;
+  ns1:hasName "PASTORELLI", "Francis (I)" .
+
+ns1:4305538f-a2fa-36ab-9368-dea76d69b215 a ns1:Organisation;
+  ns1:hasName "James (I)", "FERRY" .
+
+ns1:44c4cacf-e31a-3aab-95da-ae518247a78c a ns1:Organisation;
+  ns1:hasName "John (I)", "RABONE", "[Possibly 2 makers of the same name]" .
+
+ns1:45b8b574-8b04-3565-b573-de709841a7c4 a ns1:Organisation;
+  ns1:hasName "John", "BARRAUD" .
+
+ns1:467bca68-e172-3048-bf6e-1ed990d0fa47 a ns1:Organisation;
+  ns1:hasName "CLARK", "(Josiah) Latimer" .
+
+ns1:4753da41-c7ae-3f9f-a1e1-112cf3649a0b a ns1:Organisation;
+  ns1:hasName "James", "HOOD" .
+
+ns1:47ce00fa-e0b8-30ae-9d5c-043c2697dd53 a ns1:Organisation;
+  ns1:hasName "GILBERT", "John (II)" .
+
+ns1:486dc800-0903-3c43-93ee-4bdc18da0ab5 a ns1:Organisation;
+  ns1:hasName "Aaron", "ARONSBERG" .
+
+ns1:49350df5-63d5-3175-aa34-ddcb4dbd7227 a ns1:Organisation;
+  ns1:hasName "BARRAUD", "Hilton Paul" .
+
+ns1:4badc3a1-02db-3c66-a673-67ffff00319b a ns1:Organisation;
+  ns1:hasName "SOCIETY OF LONDON OPTICIANS" .
+
+ns1:4d7cc875-1428-354b-8801-48705c5993f5 a ns1:Organisation;
+  ns1:hasName "Thomas Odempsey", "Thomas Odemcy", "BUSS" .
+
+ns1:4f3efa58-5402-3ecb-b3d6-ad347af917e8 a ns1:Organisation;
+  ns1:hasName "Richard", "STILES", "STYLES" .
+
+ns1:520dc05f-ea58-31b5-8616-5f4b864e9099 a ns1:Organisation;
+  ns1:hasName "William", "NEW" .
+
+ns1:550578fd-72d8-3120-b46c-5f63f246c8c7 a ns1:Organisation;
+  ns1:hasName "Bryan junior", "Bryan (II)", "CORCORAN" .
+
+ns1:55516a15-8281-3f75-9233-e887568b25ef a ns1:Organisation;
+  ns1:hasName "SCATLISS", "Simon (I)", "SCATLIFF" .
+
+ns1:57eceb52-d600-3d3e-9cc5-ae5cf135776e a ns1:Organisation;
+  ns1:hasName "William", "DAVIES" .
+
+ns1:58105540-2e29-3635-9ec9-96316bfa0800 a ns1:Organisation;
+  ns1:hasName "Henry", "GAUDIN" .
+
+ns1:58209a81-c327-3cb2-b3d9-c047de0f3866 a ns1:Organisation;
+  ns1:hasName "Victory", "MASTAGLIO" .
+
+ns1:582d6530-e468-31ac-8368-e08f2634a287 a ns1:Organisation;
+  ns1:hasName "Edward", "HUMBLE" .
+
+ns1:599de350-8008-31e0-aed9-03cbd129a689 a ns1:Organisation;
+  ns1:hasName "Charles", "STRACHAN" .
+
+ns1:5d3624fe-0dae-35c0-a4f8-06514bdc7bf5 a ns1:Organisation;
+  ns1:hasName "John", "COOMBES" .
+
+ns1:5ed4b582-4e84-334e-94c9-8c81013e7878 a ns1:Organisation;
+  ns1:hasName "Ann", "EADE" .
+
+ns1:5f133b47-ceb8-32d7-bc91-eca0dda7587b a ns1:Organisation;
+  ns1:hasName "John (I)", "GARDNER", "GARDNER John, Senior" .
+
+ns1:5fa59b12-3f0e-3b5c-8b18-6399f897842c a ns1:Organisation;
+  ns1:hasName "Timothy", "CLAXTON" .
+
+ns1:5fcbc3c2-2fe3-3c01-8a9e-5168cac97021 a ns1:Organisation;
+  ns1:hasName "Edward", "DEAN" .
+
+ns1:609d92f0-26c7-3ab1-99b7-9323982bf8b5 a ns1:Organisation;
+  ns1:hasName "B.GAMMAGE", "DICAS PATENT HYDROMETER MANUFACTORY" .
+
+ns1:61e553e9-6887-3752-89da-daa551ceaa49 a ns1:Organisation;
+  ns1:hasName "KERSHAW", "Abram" .
+
+ns1:61e9ac03-9ea7-32bf-8fa6-a5f8423d05cd a ns1:Organisation;
+  ns1:hasName "Cuthbert", "BLACKBOURN" .
+
+ns1:6296e732-6a00-33d3-93dc-a00bf74e3352 a ns1:Organisation;
+  ns1:hasName "ENDOS BINOCULAR INTERNATIONAL SYNDICATE (THE)" .
+
+ns1:6329d8d9-8add-391d-837f-29606f4aa58b a ns1:Organisation;
+  ns1:hasName "WEBSTER", "R.ichard (II)" .
+
+ns1:64b7d1bb-f3ca-3f1a-a4e8-250dcb3e04dd a ns1:Organisation;
+  ns1:hasName "Joseph", "CATTANEO" .
+
+ns1:64fe4fde-6857-3549-bfe5-d83b98be6390 a ns1:Organisation;
+  ns1:hasName "AMBROSINI" .
+
+ns1:6538152e-7d1a-371f-818e-cf8b2da63bca a ns1:Organisation;
+  ns1:hasName "John Jacob", "HOLTZAPFFEL" .
+
+ns1:662f7f65-fc7a-377e-9c16-4ae2f2b7a53a a ns1:Organisation;
+  ns1:hasName "BARTON", "Jabez" .
+
+ns1:6736b218-b018-3d08-bc9d-e2a314a8503a a ns1:Organisation;
+  ns1:hasName "William", "LITTLEWORT" .
+
+ns1:675efda2-e672-35ba-9994-f075c87e8896 a ns1:Organisation;
+  ns1:hasName "ASSOCIATION OF DIAMOND MERCHANTS" .
+
+ns1:67de1d09-cbd2-3323-b5a4-4584b669d696 a ns1:Organisation;
+  ns1:hasName "ORTELLI", "A. (II)", "OILETTE" .
+
+ns1:68c6eb03-7b57-3234-bba3-43970b5ff175 a ns1:Organisation;
+  ns1:hasName "Arthur", "TITFORD" .
+
+ns1:6a24f25a-a4db-3e79-b5cd-153aefdf7ca8 a ns1:Organisation;
+  ns1:hasName "DIXEY", "Charles Anderson" .
+
+ns1:6be42dc8-cddb-381d-8d65-7fbc5255f5ed a ns1:Organisation;
+  ns1:hasName "Richard", "VENDOME", "VANDOME" .
+
+ns1:6e7390ad-d75a-3105-b9fa-edd26508ebfe a ns1:Organisation;
+  ns1:hasName "Richard (I)", "SPEAR", "SPEER, SPERE, SPEARS" .
+
+ns1:6ed15dac-f782-392d-91ca-fc201acae59e a ns1:Organisation;
+  ns1:hasName "Thomas", "IRVIN" .
+
+ns1:6f4c7e3d-41e7-36fc-a01f-70f79cabe647 a ns1:Organisation;
+  ns1:hasName "George Swan", "NOTTAGE" .
+
+ns1:6f661e03-1149-3ef7-aafe-ae805a5f495e a ns1:Organisation;
+  ns1:hasName "Patrick", "MEAGHER" .
+
+ns1:7082a4dd-87ae-3de3-b7dd-922a8c045ae5 a ns1:Organisation;
+  ns1:hasName "John (I)", "MOON", "MOON John Sen." .
+
+ns1:708e5086-da48-365b-890a-dd9e61e6cfc5 a ns1:Organisation;
+  ns1:hasName "William", "BARDIN", "BARDEN" .
+
+ns1:731e5f3e-0a4b-3a37-a25f-176136e7f4aa a ns1:Organisation;
+  ns1:hasName "Edward", "CETTI" .
+
+ns1:735864fb-cf68-3883-adfa-2fa49c4aa771 a ns1:Organisation;
+  ns1:hasName "William (I)", "HARRIS" .
+
+ns1:7419d6c0-7194-3d25-b167-514e793ddbd8 a ns1:Organisation;
+  ns1:hasName "John (I)", "CAMPBELL" .
+
+ns1:746f1be8-2109-3413-8eaf-27a6eb6ebce6 a ns1:Organisation;
+  ns1:hasName "William Henry", "THORNTHWAITE" .
+
+ns1:74aaa2a8-0a21-3dfb-98ee-26fdc94d6f38 a ns1:Organisation;
+  ns1:hasName "Robert", "STANTON" .
+
+ns1:76365e44-3a41-30c5-8afc-5eb83f3cf64d a ns1:Organisation;
+  ns1:hasName "Thomas", "TOMPION" .
+
+ns1:777c3dd8-cd30-3db4-953f-769b72cbf61f a ns1:Organisation;
+  ns1:hasName "Thomas (I)", "MUDGE" .
+
+ns1:787ffb3c-2eb1-33b7-84c0-d528c27a9683 a ns1:Organisation;
+  ns1:hasName "William", "BENTLEY" .
+
+ns1:79c7ccbf-7aed-3d11-96c5-5993689f85ab a ns1:Organisation;
+  ns1:hasName "Thomas", "COLLEY" .
+
+ns1:7b26feea-c5d7-3406-b740-86d3d35c4f89 a ns1:Organisation;
+  ns1:hasName "F.", "LURAGHI" .
+
+ns1:7cd800e2-a43d-326c-8e2f-80f7c6a7dd2d a ns1:Organisation;
+  ns1:hasName "Joseph", "Joseph Philip", "AMADIO" .
+
+ns1:7d3450cb-0cc1-3e7e-b108-0820e67e5a4d a ns1:Organisation;
+  ns1:hasName "William (I)", "WILTON" .
+
+ns1:7e44ccd5-1279-3655-aca7-2f505f9aa09c a ns1:Organisation;
+  ns1:hasName "Isaac", "JACOB" .
+
+ns1:7ee3b301-4b5d-3015-927c-c5f16e4eef0a a ns1:Organisation;
+  ns1:hasName "Jesse", "RAMSDEN" .
+
+ns1:828db8e3-2860-33ca-b2ca-b219de84533c a ns1:Organisation;
+  ns1:hasName "ULÖ CARBONS FABRIK (STOCKHOLM)" .
+
+ns1:829c0cf0-7e1e-3a78-9e0c-b6b010293090 a ns1:Organisation;
+  ns1:hasName "TROUGHTON", "Edward (I)" .
+
+ns1:84bfa60f-92cf-3898-b7f4-d30c6d67eca3 a ns1:Organisation;
+  ns1:hasName "William", "COZENS" .
+
+ns1:85643df5-8a50-357a-b534-43329fc226c1 a ns1:Organisation;
+  ns1:hasName "William", "ARONSBERG", "ARONSBERG Woolf" .
+
+ns1:86327c34-3051-36f4-8c60-cf234523c373 a ns1:Organisation;
+  ns1:hasName "HARRIS", "William (II)" .
+
+ns1:86a97afb-20f6-33f9-8b8b-a3ffca5a073f a ns1:Organisation;
+  ns1:hasName "Edmund", "MASSEY" .
+
+ns1:86c42ca8-2b18-3850-bd2b-505935c93bdf a ns1:Organisation;
+  ns1:hasName "William (I)", "FRODSHAM" .
+
+ns1:877599e4-de44-36de-96a7-60fa856a7d40 a ns1:Organisation;
+  ns1:hasName "Meinrad junior", "THEILER" .
+
+ns1:8a972204-aab3-3d1c-af05-5e6b8545cac3 a ns1:Organisation;
+  ns1:hasName "Peter", "ORTELLI", "ORTELLE, ORRELL" .
+
+ns1:8cbc8303-9d5c-3522-bc9a-8d5785a1d612 a ns1:Organisation;
+  ns1:hasName "WATTS", "Joshua James" .
+
+ns1:8cbd5230-f19e-3053-b608-5a981781b5f8 a ns1:Organisation;
+  ns1:hasName "John", "YARWELL" .
+
+ns1:8d779aca-0bfe-34e6-bc8f-2d6eeb4b7772 a ns1:Organisation;
+  ns1:hasName "William", "HEATHER" .
+
+ns1:8e9424cf-e418-38d3-8afc-4cf225fdf687 a ns1:Organisation;
+  ns1:hasName "John (II)", "RADFORD" .
+
+ns1:8ec79814-d6fa-3471-baf8-fa9f63ab8ce4 a ns1:Organisation;
+  ns1:hasName "William", "ASHMORE" .
+
+ns1:8ef74533-aadc-32eb-8ebe-16543fdf8bc9 a ns1:Organisation;
+  ns1:hasName "Edward", "HALL" .
+
+ns1:8f2fcc3d-98a2-3403-8962-5207e86a806a a ns1:Organisation;
+  ns1:hasName "Angelo", "TAGLIABUE" .
+
+ns1:8ffe8ced-352e-3dad-9fe3-b9f09e34a3a8 a ns1:Organisation;
+  ns1:hasName "Isaac", "BELL" .
+
+ns1:910d2678-6421-3dd4-8bdd-d152aa10607e a ns1:Organisation;
+  ns1:hasName "Charles William", "HADDEN" .
+
+ns1:920c4189-2b4b-3602-aaa7-c67c0b1826c8 a ns1:Organisation;
+  ns1:hasName "Pierre", "NOYER" .
+
+ns1:92414e4c-ab25-3b73-9134-c816e63d1c5c a ns1:Organisation;
+  ns1:hasName "SHEPHERD", "William Henry" .
+
+ns1:93059dae-fbb0-3bf2-9729-a78deaf6669c a ns1:Organisation;
+  ns1:hasName "CASELLA", "L. CASELLA; Luigi Pasquale; Louis P.Casella in directories from 1862",
+    "Louis Paschal or Pascal" .
+
+ns1:93e2dd89-6c23-34ac-bdb1-035ed9969240 a ns1:Organisation;
+  ns1:hasName "John (II)", "John jun", "RABONE" .
+
+ns1:94ba6a3c-55f3-3b93-a379-62cf5280e906 a ns1:Organisation;
+  ns1:hasName "John", "M'GILLIVRAY", "MCGILLIVRAY" .
+
+ns1:94c092e0-863f-3f67-9af2-c246452ef90e a ns1:Organisation;
+  ns1:hasName "William (I)", "GARDNER" .
+
+ns1:95528540-c65e-3f71-bfaa-8c50e20e0966 a ns1:Organisation;
+  ns1:hasName "Henry", "WEST" .
+
+ns1:95acc663-b262-33ba-9467-40f3afe60d3d a ns1:Organisation;
+  ns1:hasName "Alexander", "CLARKSON" .
+
+ns1:974509cc-4b5e-341c-88cb-63d434416c4c a ns1:Organisation;
+  ns1:hasName "SMITH", "James (III)" .
+
+ns1:983f40de-2ffb-326e-aa85-642a360c9721 a ns1:Organisation;
+  ns1:hasName "John William", "NORIE" .
+
+ns1:9a0dccb7-3564-3873-8369-bb145375d808 a ns1:Organisation;
+  ns1:hasName "Andrew", "SCOBBIE", "SCOBIE" .
+
+ns1:9b1ba03e-534b-38c9-bf14-f912e66e859c a ns1:Organisation;
+  ns1:hasName "Richard", "Alias MELVIN", "MELVILLE" .
+
+ns1:9d961372-77da-3598-ae16-dc9b16bd2441 a ns1:Organisation;
+  ns1:hasName "John (I)", "REDFORD", "RADFORD" .
+
+ns1:a2ee8c71-12c2-37a9-b3ae-bc7042fb93c2 a ns1:Organisation;
+  ns1:hasName "John", "Iohn", "WORGAN" .
+
+ns1:a45fad16-951a-3c4d-947f-e04965c5a790 a ns1:Organisation;
+  ns1:hasName "Henry (II)", "GARDNER" .
+
+ns1:a46491cf-8b7e-3fd2-a972-51d56c4e8c31 a ns1:Organisation;
+  ns1:hasName "John (I)", "DOLLOND" .
+
+ns1:a50987da-f8a8-38dd-8eda-14029eff3b46 a ns1:Organisation;
+  ns1:hasName "George", "MARGETTS" .
+
+ns1:a5c76565-3f85-3cb7-b239-5c9f84c187f9 a ns1:Organisation;
+  ns1:hasName "OSBORNE", "Thomas Paine Gerald" .
+
+ns1:a623d453-607b-3890-b011-3dc8ff5c8369 a ns1:Organisation;
+  ns1:hasName "ELLIOTT", "William Edward (I)" .
+
+ns1:a653c876-e711-34bb-b5e1-b77971c9cb4d a ns1:Organisation;
+  ns1:hasName "Alexander", "GARDENER (Directory error)", "GARDEN" .
+
+ns1:a951aa24-c2b1-378e-8658-ba457d9c7096 a ns1:Organisation;
+  ns1:hasName "John (I)", "NEWTON" .
+
+ns1:a95c4e17-127d-3279-bfa2-b0a85e3ec26a a ns1:Organisation;
+  ns1:hasName "KING", "Thomas Davis" .
+
+ns1:ab5bff87-b4de-3474-9934-b3cf0a7fd844 a ns1:Organisation;
+  ns1:hasName "HEATH", "Robert Vernon" .
+
+ns1:ac672ab4-88f4-36e4-8ef9-95efd141e189 a ns1:Organisation;
+  ns1:hasName "Bryan (I)", "CORCORAN" .
+
+ns1:ac6e73a7-5a3f-3a34-aa95-1dbaa9a0d0f6 a ns1:Organisation;
+  ns1:hasName "WILLIAMS", "Edward William" .
+
+ns1:ae33f231-cae0-38dc-af7f-a2c2234f5025 a ns1:Organisation;
+  ns1:hasName "James", "MASPOLI" .
+
+ns1:ae4390bf-4e86-3b54-a825-c68dfb3de95b a ns1:Organisation;
+  ns1:hasName "John", "HUTTON" .
+
+ns1:ae99e00d-b9de-3c19-aa71-3a50dfb04a58 a ns1:Organisation;
+  ns1:hasName "Henry", "SUTTON", "Henricus" .
+
+ns1:aea88ddb-194e-3124-9380-9f0fd4fd081b a ns1:Organisation;
+  ns1:hasName "Andrew", "FORNELLI" .
+
+ns1:aec1a6c4-9090-34b6-b445-a4fce1debc3e a ns1:Organisation;
+  ns1:hasName "STANLEY", "STANLEY William Ford Robinson", "William Ford" .
+
+ns1:af39b2ed-4fce-34ea-88ae-7f273d805d46 a ns1:Organisation;
+  ns1:hasName "Charles", "EDWARDS" .
+
+ns1:b3182ff3-d8d7-3584-99fb-130593ec671e a ns1:Organisation;
+  ns1:hasName "GAUDIN", "Alexis" .
+
+ns1:b3a361f9-28fa-33a1-a059-51fd15506492 a ns1:Organisation;
+  ns1:hasName "WHYTE", "William David" .
+
+ns1:b4b28ab8-ae4d-3205-8913-935bcc7571b7 a ns1:Organisation;
+  ns1:hasName "Lewis", "BRAHAM" .
+
+ns1:b4c9f6fb-5b73-3fa4-a6bf-90bdbea445b2 a ns1:Organisation;
+  ns1:hasName "NEWTON", "Frederick", "Frederic" .
+
+ns1:b4e096a7-cd54-37f9-b631-728f56ce1396 a ns1:Organisation;
+  ns1:hasName "Robert", "ATKINS" .
+
+ns1:b50110fd-3780-3f5d-8634-b16b78aac476 a ns1:Organisation;
+  ns1:hasName "R.", "BAIN" .
+
+ns1:b52be790-8b48-3238-b06d-6d0cbee4d7ec a ns1:Organisation;
+  ns1:hasName "Peter Airth", "FEATHERS" .
+
+ns1:b600079d-6c4f-3e00-9461-ba7bac3847a1 a ns1:Organisation;
+  ns1:hasName "James (I)", "WATT" .
+
+ns1:b6c280a7-e45a-371c-b8ec-5b652c38b921 a ns1:Organisation;
+  ns1:hasName "James(I)", "BEDINGTON" .
+
+ns1:b7051de8-96ac-35f3-a128-00fb148723af a ns1:Organisation;
+  ns1:hasName "George Charles", "LILLEY" .
+
+ns1:bb66bd13-fe6a-386e-ab86-492c54f95cc1 a ns1:Organisation;
+  ns1:hasName "William", "CLEMENTS" .
+
+ns1:bbad16c1-00f8-3366-8350-5e597e09aec8 a ns1:Organisation;
+  ns1:hasName "WATSON", "Edward (II)" .
+
+ns1:bbcaeadf-a0ec-35fa-be12-eb395ba6ffde a ns1:Organisation;
+  ns1:hasName "Authur Ernest", "GREY" .
+
+ns1:bcf0a1c4-98e5-381a-a48b-4ccd1fce79c1 a ns1:Organisation;
+  ns1:hasName "CRAWFORD", "Tyson" .
+
+ns1:bde0f990-eca7-3353-8f61-6ef53b169173 a ns1:Organisation;
+  ns1:hasName "William", "CARY", "CAREY" .
+
+ns1:be82c9a4-3817-3a5a-ad79-a0cee4129787 a ns1:Organisation;
+  ns1:hasName "William (I)", "RADFORD" .
+
+ns1:bed0d38b-e9ff-30ad-8cbe-c726ebd0cc08 a ns1:Organisation;
+  ns1:hasName "Thomas", "FINER" .
+
+ns1:bee2e91d-ff8e-35fe-8c75-c13832da0ad9 a ns1:Organisation;
+  ns1:hasName "John (I)", "JONES", "Jones of Holborn" .
+
+ns1:bf5d0bb9-e758-303a-a2aa-14cc7aee46b1 a ns1:Organisation;
+  ns1:hasName "THORNTON", "Alexander George" .
+
+ns1:c028abd2-ee1c-3db4-8c1d-bb66e19e7de6 a ns1:Organisation;
+  ns1:hasName "MARTIN'S MEDICAL MAGNETS" .
+
+ns1:c34cc76b-d6b6-3449-a113-85966cf9a68d a ns1:Organisation;
+  ns1:hasName "MARTIN'S MAGNETIC APPLIANCES" .
+
+ns1:c3615a4e-3e33-3523-b206-4c41d0af8118 a ns1:Organisation;
+  ns1:hasName "Justin", "VULLIAMY" .
+
+ns1:c460ac2a-3c4b-37ad-827e-32bb677c5477 a ns1:Organisation;
+  ns1:hasName "CLIFTON INSTRUMENTS" .
+
+ns1:c4a03e06-20fe-364a-b021-7d7682f40fcb a ns1:Organisation;
+  ns1:hasName "GREEN", "Stephen" .
+
+ns1:c5a5f316-cb89-3d7b-96db-80e0e58e3a0d a ns1:Organisation;
+  ns1:hasName "William", "THOMSON", "KELVIN Lord (1st Baron Kelvin of Largs)" .
+
+ns1:c5b83946-2601-317d-bb61-d7ea65017c16 a ns1:Organisation;
+  ns1:hasName "FREEMAN", "Samuel (II)" .
+
+ns1:c73959ab-9a5a-3bc9-9adb-6db8b531fdcd a ns1:Organisation;
+  ns1:hasName "John", "BELCHER" .
+
+ns1:c9a2a842-45e3-3fa8-a93f-b7841545dc51 a ns1:Organisation;
+  ns1:hasName "L.O.", "Ludwig", "OERTLING" .
+
+ns1:c9c4b587-55ac-3e06-843a-6b37c3a4a38f a ns1:Organisation;
+  ns1:hasName "David", "LANGSTON" .
+
+ns1:ca447d6c-f602-3aa0-9127-5af977625a3c a ns1:Organisation;
+  ns1:hasName "Elizabeth", "DENT", "née DAVIS, formerly RIPPON" .
+
+ns1:cba2176a-5fb2-3f11-bd44-e979c1231bcd a ns1:Organisation;
+  ns1:hasName "Joseph", "ZANETTI" .
+
+ns1:cd5d3ac4-7010-3547-92f1-f3d197346428 a ns1:Organisation;
+  ns1:hasName "WATKINS", "Francis (IV)" .
+
+ns1:cf0ee8bd-6c62-3fb9-b932-31e1a7a7241c a ns1:Organisation;
+  ns1:hasName "H.", "NALDER" .
+
+ns1:cf3cda4a-e1fa-3dfb-820a-60bef9585f1f a ns1:Organisation;
+  ns1:hasName "Charles Thomas", "GAMBRELL" .
+
+ns1:cf46d7e8-ab7b-3f84-8305-184afb351941 a ns1:Organisation;
+  ns1:hasName "Thomas", "AGNEW" .
+
+ns1:cf78cc1c-f87b-3bd4-b62b-060b5863ae33 a ns1:Organisation;
+  ns1:hasName "RICHTER'SCHE FABRIKEN" .
+
+ns1:d16cb1b4-4d55-3ecb-b019-5e55f2d99376 a ns1:Organisation;
+  ns1:hasName "John", "PORTER" .
+
+ns1:d18d2a66-e935-3413-b56f-53b1efe4b5d7 a ns1:Organisation;
+  ns1:hasName "BARRAUD", "Frederick Joseph" .
+
+ns1:d1fbe4a5-f4e4-35a5-8626-3d364cd7692f a ns1:Organisation;
+  ns1:hasName "Joseph", "BECK" .
+
+ns1:d350d9b5-c48d-3b19-b790-2d1547bc8de3 a ns1:Organisation;
+  ns1:hasName "George", "WILLDEY", "WILDEY, WELLDY" .
+
+ns1:d45ea702-f2ab-3c2b-bbb5-2da590f5969a a ns1:Organisation;
+  ns1:hasName "OPTICAL INSTITUTE OF LONDON" .
+
+ns1:d47b78ba-e5f5-33cc-8229-792ca63f66ac a ns1:Organisation;
+  ns1:hasName "SIMPSON", "Robert D." .
+
+ns1:d47e4a43-4400-3495-9478-f3f9dae2dc1d a ns1:Organisation;
+  ns1:hasName "Edward", "WHITFIELD" .
+
+ns1:d66caf7b-56de-305a-b45c-8fdbd54b8882 a ns1:Organisation;
+  ns1:hasName "Alexander", "Alexandre", "COIFFIER" .
+
+ns1:d74e618c-f00a-31af-919e-ae0cc38f8acb a ns1:Organisation;
+  ns1:hasName "James (I)", "THOMSON" .
+
+ns1:d7b9febe-1c10-3480-87ca-3ad89a24f99f a ns1:Organisation;
+  ns1:hasName "George", "POCOCK" .
+
+ns1:d7c5878a-127c-3bca-9d60-a509fa5f437c a ns1:Organisation;
+  ns1:hasName "LUNETTERIE SPÉCIALE" .
+
+ns1:d850f972-6ebd-3d9c-9c3a-b84cfd227e91 a ns1:Organisation;
+  ns1:hasName "Edward", "JENKIN" .
+
+ns1:d94b6558-c38b-3822-899a-2710f435c882 a ns1:Organisation;
+  ns1:hasName "Paul Emile", "CHAPPUIS" .
+
+ns1:d9fd6814-8f1e-3395-8572-e7c8ab4d5c18 a ns1:Organisation;
+  ns1:hasName "SMITH", "Addison" .
+
+ns1:da190e3d-3aee-3621-a6d1-7dad4d64305f a ns1:Organisation;
+  ns1:hasName "Edward (II)", "DIXEY" .
+
+ns1:daf8fa19-422e-3977-82db-8e9a52853b5b a ns1:Organisation;
+  ns1:hasName "Thomas (II)", "BLUNT" .
+
+ns1:dbdce0a5-aa52-3e4d-8180-878582eed295 a ns1:Organisation;
+  ns1:hasName "William", "WESTLEY" .
+
+ns1:dd6170fa-eb56-3e70-b705-3109a02dbe53 a ns1:Organisation;
+  ns1:hasName "HAAS", "Jacob Bernhard" .
+
+ns1:ddbcf7fe-2f01-343c-adbd-ade1307a9e3b a ns1:Organisation;
+  ns1:hasName "WILLIAMS", "William (II)" .
+
+ns1:de50ec0b-5a40-38a5-b52b-7a2b9952b329 a ns1:Organisation;
+  ns1:hasName "John (I)", "FRODSHAM" .
+
+ns1:de9e783f-c9d7-3c60-a7da-baf89132ab16 a ns1:Organisation;
+  ns1:hasName "Charles", "FRODSHAM" .
+
+ns1:dfe39cfc-a1ac-3d6d-a7f2-7ae4d959aabf a ns1:Organisation;
+  ns1:hasName "Lewis", "SOLCHA" .

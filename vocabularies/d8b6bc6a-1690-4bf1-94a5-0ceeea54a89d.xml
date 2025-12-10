@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <skos:Concept rdf:about="http://localhost:8000/4ba865a1-ea7e-4f2c-8531-f8df9e21b7c7">
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="http://localhost:8000/d8b6bc6a-1690-4bf1-94a5-0ceeea54a89d">
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/521d4fd2-4b67-4c95-9659-ec864ed94ae8"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/4ba865a1-ea7e-4f2c-8531-f8df9e21b7c7"/>
+        <dcterms:identifier xml:lang="en">{"id": "3c1f8f0d-b4aa-4f1e-96f8-793fb2940f80", "value": "http://localhost:8000/d8b6bc6a-1690-4bf1-94a5-0ceeea54a89d"}</dcterms:identifier>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/405fc241-b97c-40f2-a359-3bbf3db390cd"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/bb779ade-3d25-48af-a8ec-ec3fe6e69ddf"/>
+        <dcterms:title xml:lang="en">{"id": "e0fc66a9-043d-4b14-8092-442f8c43d87b", "value": "Freed Mode"}</dcterms:title>
+        <dcterms:identifier xml:lang="en">{"id": "6d0b28f5-42c9-4165-bc34-6a3651009082", "value": "http://localhost:8000/d8b6bc6a-1690-4bf1-94a5-0ceeea54a89d"}</dcterms:identifier>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:prefLabel xml:lang="en">{"id": "c0feff1b-bc9a-4ae3-a449-6541adebc373", "value": "Redemption"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/bb779ade-3d25-48af-a8ec-ec3fe6e69ddf">
+    <dcterms:identifier xml:lang="en">{"id": "0ef755a2-5f33-402b-9d4a-edd3792bc031", "value": "http://localhost:8000/bb779ade-3d25-48af-a8ec-ec3fe6e69ddf"}</dcterms:identifier>
+    <skos:narrower>
+      <skos:Concept rdf:about="http://localhost:8000/5831efcf-7b33-44a3-a93f-55ccf96379ca">
+        <skos:inScheme rdf:resource="http://localhost:8000/d8b6bc6a-1690-4bf1-94a5-0ceeea54a89d"/>
+        <skos:prefLabel xml:lang="en">{"id": "96cc8215-ce3c-4da8-8db6-9b694598c128", "value": "Charitable Support"}</skos:prefLabel>
+        <dcterms:identifier xml:lang="en">{"id": "ebd4786a-d763-473d-b716-5af3ac25ce0b", "value": "http://localhost:8000/5831efcf-7b33-44a3-a93f-55ccf96379ca"}</dcterms:identifier>
+        <dcterms:identifier xml:lang="en">{"id": "20ce2af9-e1fe-4b22-a1f7-0e3d099d8a44", "value": "http://localhost:8000/5831efcf-7b33-44a3-a93f-55ccf96379ca"}</dcterms:identifier>
+      </skos:Concept>
+    </skos:narrower>
+    <skos:prefLabel xml:lang="en">{"id": "803ff382-dd82-492c-9e10-178c43ddf419", "value": "Purchase"}</skos:prefLabel>
+    <skos:narrower>
+      <skos:Concept rdf:about="http://localhost:8000/71fb84ad-05ad-42bc-8b80-a09e5dee7df7">
+        <skos:inScheme rdf:resource="http://localhost:8000/d8b6bc6a-1690-4bf1-94a5-0ceeea54a89d"/>
+        <skos:prefLabel xml:lang="en">{"id": "a9125a79-a131-495c-a8da-276d0d146936", "value": "Reduced Fees"}</skos:prefLabel>
+        <dcterms:identifier xml:lang="en">{"id": "dd9c4f6f-2378-4458-a04c-16ecb184718b", "value": "http://localhost:8000/71fb84ad-05ad-42bc-8b80-a09e5dee7df7"}</dcterms:identifier>
+        <dcterms:identifier xml:lang="en">{"id": "eebad1fc-b55d-4b6f-9fc8-9aceeb934c9d", "value": "http://localhost:8000/71fb84ad-05ad-42bc-8b80-a09e5dee7df7"}</dcterms:identifier>
+      </skos:Concept>
+    </skos:narrower>
+    <dcterms:identifier xml:lang="en">{"id": "0d6c160b-d905-4d8c-8d97-b12025c7f9cd", "value": "http://localhost:8000/bb779ade-3d25-48af-a8ec-ec3fe6e69ddf"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/d8b6bc6a-1690-4bf1-94a5-0ceeea54a89d"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/521d4fd2-4b67-4c95-9659-ec864ed94ae8">
+    <skos:prefLabel xml:lang="en">{"id": "0a193277-13d0-426d-a6bc-b674c4c2406c", "value": "Examination"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "7b53a1e9-47bf-430f-ac2a-219e01da25a6", "value": "http://localhost:8000/521d4fd2-4b67-4c95-9659-ec864ed94ae8"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/d8b6bc6a-1690-4bf1-94a5-0ceeea54a89d"/>
+    <dcterms:identifier xml:lang="en">{"id": "cad6e4dd-adc9-4a8f-9b5b-669b081e88fc", "value": "http://localhost:8000/521d4fd2-4b67-4c95-9659-ec864ed94ae8"}</dcterms:identifier>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/405fc241-b97c-40f2-a359-3bbf3db390cd">
+    <dcterms:identifier xml:lang="en">{"id": "72df0046-63f9-42d7-a3fc-f1875df4e467", "value": "http://localhost:8000/405fc241-b97c-40f2-a359-3bbf3db390cd"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/d8b6bc6a-1690-4bf1-94a5-0ceeea54a89d"/>
+    <skos:prefLabel xml:lang="en">{"id": "dd8457a7-0007-4409-81ec-76b47cd4fae2", "value": "Patrimony"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "36ce233f-0a0a-4cb1-87d8-df837bcfeff2", "value": "http://localhost:8000/405fc241-b97c-40f2-a359-3bbf3db390cd"}</dcterms:identifier>
+  </skos:Concept>
+</rdf:RDF>

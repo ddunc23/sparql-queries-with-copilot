@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/">
+  <skos:Concept rdf:about="http://localhost:8000/c834fee1-17e4-40ed-b5d7-5bc5e3e9018e">
+    <dcterms:identifier xml:lang="en">{"id": "d6517d1f-743d-468d-ba07-d9596d47d615", "value": "http://localhost:8000/c834fee1-17e4-40ed-b5d7-5bc5e3e9018e"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "4748b66d-1646-4e2d-b3ce-d90b61bdba35", "value": "Uncertain"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "7e8a9f1c-a099-4160-9fa8-7228a7dd10b2", "value": "http://localhost:8000/c834fee1-17e4-40ed-b5d7-5bc5e3e9018e"}</dcterms:identifier>
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="http://localhost:8000/c95c5ce6-0499-4bf3-bff6-5351bbde1212">
+        <dcterms:identifier xml:lang="en">{"id": "80df6c63-3f7b-4b2b-bf4d-2eeef22f914f", "value": "http://localhost:8000/c95c5ce6-0499-4bf3-bff6-5351bbde1212"}</dcterms:identifier>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/c834fee1-17e4-40ed-b5d7-5bc5e3e9018e"/>
+        <dcterms:title xml:lang="en">{"id": "9a6c9b3d-46f4-4358-bb31-d8861b022a03", "value": "Confidence Type"}</dcterms:title>
+        <dcterms:identifier xml:lang="en">{"id": "25c26049-eca6-4f19-baad-3f9770c9f881", "value": "http://localhost:8000/c95c5ce6-0499-4bf3-bff6-5351bbde1212"}</dcterms:identifier>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/25687c2f-c0ae-4c45-9301-85a1846e5325"/>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/25687c2f-c0ae-4c45-9301-85a1846e5325">
+    <dcterms:identifier xml:lang="en">{"id": "34e41467-9115-4768-b001-6eb2b8c757f9", "value": "http://localhost:8000/25687c2f-c0ae-4c45-9301-85a1846e5325"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "5a5e765a-c309-473d-a2eb-8615634ac622", "value": "Fuzzy"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "aa0b72f4-9359-4454-b485-10c19e097ab8", "value": "http://localhost:8000/25687c2f-c0ae-4c45-9301-85a1846e5325"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/c95c5ce6-0499-4bf3-bff6-5351bbde1212"/>
+  </skos:Concept>
+</rdf:RDF>

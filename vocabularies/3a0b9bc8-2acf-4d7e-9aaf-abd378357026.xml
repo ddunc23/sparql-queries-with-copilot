@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/">
+  <skos:Concept rdf:about="http://localhost:8000/487868b5-8b92-406e-b959-637eb8163177">
+    <skos:prefLabel xml:lang="en">{"id": "7b74ea6d-2424-461c-bcd2-7de244f0a31d", "value": "Occurred Before"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "6228fa35-c959-4ad9-8b76-a0a2bc0dd1d7", "value": "http://localhost:8000/487868b5-8b92-406e-b959-637eb8163177"}</dcterms:identifier>
+    <dcterms:identifier xml:lang="en">{"id": "9c9730e0-020a-43fb-b533-2fb3fad8c139", "value": "http://localhost:8000/487868b5-8b92-406e-b959-637eb8163177"}</dcterms:identifier>
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="http://localhost:8000/3a0b9bc8-2acf-4d7e-9aaf-abd378357026">
+        <dcterms:identifier xml:lang="en">{"id": "02e64fb3-e9ec-465e-a6fd-09e39aa2dbaa", "value": "http://localhost:8000/3a0b9bc8-2acf-4d7e-9aaf-abd378357026"}</dcterms:identifier>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/487868b5-8b92-406e-b959-637eb8163177"/>
+        <dcterms:title xml:lang="en">{"id": "283f6613-52bf-4c49-9ed5-ea934943796a", "value": "Date Type"}</dcterms:title>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/7985b685-a503-492b-b6b9-4c13b899b4e3"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/fbd5d6e6-581d-4f6d-8405-f2c1e262c892"/>
+        <dcterms:identifier xml:lang="en">{"id": "1ae78c23-c489-4ff6-8073-f2131fb00452", "value": "http://localhost:8000/3a0b9bc8-2acf-4d7e-9aaf-abd378357026"}</dcterms:identifier>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/4a3573a4-513d-40ce-9542-36f95eba9a25"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/a3081d44-587a-4d8b-a4d8-2b90a99ad82b"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/25aa42de-71bb-4485-b870-26530e614824"/>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/7985b685-a503-492b-b6b9-4c13b899b4e3">
+    <skos:inScheme rdf:resource="http://localhost:8000/3a0b9bc8-2acf-4d7e-9aaf-abd378357026"/>
+    <skos:prefLabel xml:lang="en">{"id": "64f38324-f1d0-4b9a-b0e5-e00508e4961a", "value": "Occurred Within 4 Years"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/fbd5d6e6-581d-4f6d-8405-f2c1e262c892">
+    <skos:prefLabel xml:lang="en">{"id": "68a16b79-6404-4b6a-98be-20291065f64a", "value": "Occurred Within 1 Year"}</skos:prefLabel>
+    <skos:inScheme rdf:resource="http://localhost:8000/3a0b9bc8-2acf-4d7e-9aaf-abd378357026"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/a3081d44-587a-4d8b-a4d8-2b90a99ad82b">
+    <dcterms:identifier xml:lang="en">{"id": "fc633b27-466a-464c-8055-60f2527ad91f", "value": "http://localhost:8000/a3081d44-587a-4d8b-a4d8-2b90a99ad82b"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/3a0b9bc8-2acf-4d7e-9aaf-abd378357026"/>
+    <dcterms:identifier xml:lang="en">{"id": "c686ed6b-d827-4a85-b232-2bb6e6549595", "value": "http://localhost:8000/a3081d44-587a-4d8b-a4d8-2b90a99ad82b"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "46863611-d65b-4adf-944e-24394dab676f", "value": "Known Date"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/4a3573a4-513d-40ce-9542-36f95eba9a25">
+    <skos:inScheme rdf:resource="http://localhost:8000/3a0b9bc8-2acf-4d7e-9aaf-abd378357026"/>
+    <skos:prefLabel xml:lang="en">{"id": "9ea7d8bb-0c35-4aa6-9682-88f441ee59a6", "value": "Occurred Within 2 Years"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/25aa42de-71bb-4485-b870-26530e614824">
+    <dcterms:identifier xml:lang="en">{"id": "270d7ab3-e8d7-429b-9ac5-137f2bd019e8", "value": "http://localhost:8000/25aa42de-71bb-4485-b870-26530e614824"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/3a0b9bc8-2acf-4d7e-9aaf-abd378357026"/>
+    <dcterms:identifier xml:lang="en">{"id": "d03f5634-65ff-45ed-8395-1e90b2308aa5", "value": "http://localhost:8000/25aa42de-71bb-4485-b870-26530e614824"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "eb931a41-00cd-421c-bcdd-a2ac55d8a7be", "value": "Occurred After"}</skos:prefLabel>
+  </skos:Concept>
+</rdf:RDF>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <skos:Concept rdf:about="http://localhost:8000/e5b1c8fa-0e6c-4e24-86fc-77f8aecc79c2">
+    <dcterms:identifier xml:lang="en">{"id": "57544c68-20af-4109-985e-8e2489abf936", "value": "http://localhost:8000/e5b1c8fa-0e6c-4e24-86fc-77f8aecc79c2"}</dcterms:identifier>
+    <skos:narrower>
+      <skos:Concept rdf:about="http://localhost:8000/159785c0-94ba-4597-8380-f52154a29846">
+        <dcterms:identifier xml:lang="en">{"id": "66547c9d-c1c4-4d96-917e-cd1186cbfcbc", "value": "http://localhost:8000/159785c0-94ba-4597-8380-f52154a29846"}</dcterms:identifier>
+        <skos:inScheme rdf:resource="http://localhost:8000/29fe6f3b-b424-4369-a531-f2037017f7b2"/>
+        <skos:prefLabel xml:lang="en">{"id": "9665324a-33b0-4e5c-b1d1-359adc41b000", "value": "Foreign Brother"}</skos:prefLabel>
+        <dcterms:identifier xml:lang="en">{"id": "39537d0e-3ed7-40fb-bcad-6ce0b545b675", "value": "http://localhost:8000/159785c0-94ba-4597-8380-f52154a29846"}</dcterms:identifier>
+      </skos:Concept>
+    </skos:narrower>
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="http://localhost:8000/29fe6f3b-b424-4369-a531-f2037017f7b2">
+        <dcterms:title xml:lang="en">{"id": "75c1a218-50e4-4768-8b6e-49561069f4cc", "value": "Freed Category"}</dcterms:title>
+        <dcterms:identifier xml:lang="en">{"id": "d7d31b2b-b3e7-4b16-bf61-bc48876d8235", "value": "http://localhost:8000/29fe6f3b-b424-4369-a531-f2037017f7b2"}</dcterms:identifier>
+        <dcterms:identifier xml:lang="en">{"id": "5e3be44e-8c6c-42cb-9094-6ec1a830f32d", "value": "http://localhost:8000/29fe6f3b-b424-4369-a531-f2037017f7b2"}</dcterms:identifier>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/e780e517-9e77-43b5-8f74-6b29f487c365"/>
+        <skos:hasTopConcept rdf:resource="http://localhost:8000/e5b1c8fa-0e6c-4e24-86fc-77f8aecc79c2"/>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <dcterms:identifier xml:lang="en">{"id": "34792023-3c6b-45f6-b996-9b08bd98e272", "value": "http://localhost:8000/e5b1c8fa-0e6c-4e24-86fc-77f8aecc79c2"}</dcterms:identifier>
+    <skos:prefLabel xml:lang="en">{"id": "2c24474b-bd63-40c6-8f20-4c65300c04da", "value": "Brother"}</skos:prefLabel>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://localhost:8000/e780e517-9e77-43b5-8f74-6b29f487c365">
+    <skos:prefLabel xml:lang="en">{"id": "584a1107-1bff-41d6-b244-818498bf539e", "value": "Loose"}</skos:prefLabel>
+    <dcterms:identifier xml:lang="en">{"id": "a8acb2a7-0ec2-4d74-93f7-5facd9db4816", "value": "http://localhost:8000/e780e517-9e77-43b5-8f74-6b29f487c365"}</dcterms:identifier>
+    <skos:inScheme rdf:resource="http://localhost:8000/29fe6f3b-b424-4369-a531-f2037017f7b2"/>
+    <dcterms:identifier xml:lang="en">{"id": "c529c70f-e0a5-4bef-bdea-1a55a593d963", "value": "http://localhost:8000/e780e517-9e77-43b5-8f74-6b29f487c365"}</dcterms:identifier>
+  </skos:Concept>
+</rdf:RDF>

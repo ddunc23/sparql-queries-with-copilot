@@ -1,0 +1,66 @@
+PREFIX ns1: <http://www.toolsofknowledge.org/SIMEOn#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+CONSTRUCT {
+  ?person a ns1:Person ;
+          ns1:hasGivenName ?givenName ;
+          ns1:hasSurname ?surname .
+  ?object a ns1:Object ;
+          ns1:hasName ?objectName ;
+          ns1:hasDescription ?objectDesc ;
+          <http://purl.org/dc/terms/creator> ?maker .
+  ?maker a ns1:Person ;
+         ns1:hasGivenName ?makerGivenName ;
+         ns1:hasSurname ?makerSurname .
+  ?org a ns1:Organisation ;
+       ns1:hasName ?orgName .
+  ?lifeEvent a ns1:LifeEvent ;
+            ns1:hasType ?lifeEventType ;
+            ns1:hasStartDate ?lifeEventStart ;
+            ns1:hasEndDate ?lifeEventEnd ;
+            ns1:involved ?person .
+  ?guild a ns1:Guild ;
+         ns1:hasName ?guildName ;
+         ns1:hasType ?guildType ;
+         ns1:hasStartDate ?guildStart ;
+         ns1:hasEndDate ?guildEnd ;
+         ns1:involved ?person .
+}
+WHERE {
+  # Get a few people
+  ?person a ns1:Person .
+  OPTIONAL { ?person ns1:hasGivenName ?givenName. }
+  OPTIONAL { ?person ns1:hasSurname ?surname. }
+  # Get a few objects
+  ?object a ns1:Object .
+  OPTIONAL { ?object ns1:hasName ?objectName. }
+  OPTIONAL { ?object ns1:hasDescription ?objectDesc. }
+  OPTIONAL {
+    ?object <http://purl.org/dc/terms/creator> ?maker .
+    ?maker a ns1:Person .
+    OPTIONAL { ?maker ns1:hasGivenName ?makerGivenName. }
+    OPTIONAL { ?maker ns1:hasSurname ?makerSurname. }
+  }
+  FILTER(?person != ?maker) # Avoid self-links if needed
+  # Get a few organisations
+  OPTIONAL { ?org a ns1:Organisation . OPTIONAL { ?org ns1:hasName ?orgName. } }
+  # Get a few life events for people
+  OPTIONAL {
+    ?lifeEvent a ns1:LifeEvent ;
+              ns1:hasType ?lifeEventType ;
+              ns1:involved ?person .
+    OPTIONAL { ?lifeEvent ns1:hasStartDate ?lifeEventStart. }
+    OPTIONAL { ?lifeEvent ns1:hasEndDate ?lifeEventEnd. }
+  }
+  # Get a few guilds for people
+  OPTIONAL {
+    ?guild a ns1:Guild ;
+           ns1:hasName ?guildName ;
+           ns1:hasType ?guildType ;
+           ns1:involved ?person .
+    OPTIONAL { ?guild ns1:hasStartDate ?guildStart. }
+    OPTIONAL { ?guild ns1:hasEndDate ?guildEnd. }
+  }
+}
+LIMIT 50

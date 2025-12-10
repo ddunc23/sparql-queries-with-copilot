@@ -1,0 +1,18 @@
+# OS files (macOS, Windows, common)
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# IPython / Jupyter
+.ipynb_checkpoints/
+*.ipynb
+.ipython/
+.python_history/
