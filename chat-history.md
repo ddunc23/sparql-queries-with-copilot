@@ -63,7 +63,9 @@ The query works by:
 
 If you have sample data or know more about how the relationships are structured in your dataset, I can refine the query further!
 
-User: can you rewrite that so that it finds *people* with addresses in Edinburgh please?
+### *This query didn't work...*
+
+**User: can you rewrite that so that it finds *people* with addresses in Edinburgh please?**
 
 Copilot: I've updated the query to find all people (not just instrument makers) with addresses in Edinburgh. The key changes are:
 
@@ -548,8 +550,11 @@ LIMIT 50
 **100-500 triples** showing 2-3 complete examples would be perfect. Even **just 50 triples** showing one complete person-address-place chain would be incredibly helpful!
 
 Would you like help creating a CONSTRUCT query to extract a good sample from your dataset?
-User: could you write me a sparql query that returns a representative sample of the data with as many fields populated as possible? Ie. a small but rich subset
+
+**User: could you write me a sparql query that returns a representative sample of the data with as many fields populated as possible? Ie. a small but rich subset**
+
 Copilot: Absolutely! Here's a SPARQL query that will extract a small but rich sample with as many fields populated as possible: 
+
 Copilot: I've created a SPARQL CONSTRUCT query that will extract a rich sample! Here's what it does:
 
 ## Key Features:
@@ -697,6 +702,7 @@ If your data uses a different property for the maker or for instrument type, let
 
 **The query you just wrote with the a data subset didn't work, but the one you wrote with the whole dataset did (copied below). What's missing here, and what else needs to be in your extract_sample_data.sparql query to give you the information you need?**
 
+```sparql
 PREFIX ns1: <http://www.toolsofknowledge.org/SIMEOn#>
 PREFIX dct: <http://purl.org/dc/terms/>
 
@@ -744,6 +750,8 @@ WHERE {
   }
 }
 ORDER BY ?catalogueId
+```
+
 Copilot: This is a great diagnostic question! Here’s what’s missing from the sample data and what you’d need to include in your 
 Copilot:  query to enable writing and testing queries like the one above:
 
@@ -841,12 +849,8 @@ WHERE {
 Include instrument objects, their properties, and their maker relationships in your sample data.
 
 If you add these to your sample, I’ll be able to write and test queries for instruments and their makers, just like with the full dataset!
-User: can you update the extract_sample_data.sparql query please?
-Copilot: 
-```
 
-Copilot: 
-```
+**User: can you update the extract_sample_data.sparql query please?**
 
 Copilot: The 
 Copilot:  query is now updated! It will extract:
@@ -961,6 +965,8 @@ LIMIT 50
 - **Use more specific patterns and filters**
 
 This will make your sample extraction much faster and still provide rich, useful data for query development!
+
+### **This did indeed work.**
 
 **User: I've updated the sample data. Can you write me a query that returns all the theodolites and their makers please?**
 
